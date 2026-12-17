@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+tiktok_mcp.json
+tiktok_tokens.json
+tiktok_login_state.json
+.env
